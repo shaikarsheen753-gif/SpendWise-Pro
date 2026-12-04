@@ -73,3 +73,6 @@ SpendWise-Pro/
 
 ## Security
 RLS limits rows to the signed-in user's auth UID. The backend verifies the access token and uses that user's token for database requests. Never expose a service-role key. For production, add rate limiting, automated tests, logging, and a security review.
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/0c99cf89-6a80-4204-ae51-0dcd49aa18f7" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/437212f7-f348-4396-aa8f-88f87867731e" />
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/9a87dc73-a6ad-457d-ab7c-e4836e583dc1" />
